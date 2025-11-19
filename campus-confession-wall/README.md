@@ -113,4 +113,4 @@ campus-confession-wall/
 
 ## 开发者
 
-校园表白墙项目 © 2025
+chtholly_daisuki © 2025
